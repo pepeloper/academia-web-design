@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AcademIA · referencia de maquetación</title>
+    <link rel="stylesheet" href="academia.css" />
+  </head>
+  <body>
+    <!-- Referencia en HTML. En JSX: class pasa a className y for a htmlFor. -->
+
+    <!-- Cursos -->
+    <header class="header">
+      <a class="logo" href="#">Academ<span>IA</span></a>
+      <nav class="nav">
+        <a class="active" href="#">Cursos</a>
+        <a href="#">Mis inscripciones</a>
+      </nav>
+      <div class="header-user">
+        luis@academia.dev
+        <button class="button secondary">Salir</button>
+      </div>
+    </header>
+    <main class="page">
+      <div class="page-heading">
+        <h1>Cursos</h1>
+        <p class="count">6 cursos</p>
+      </div>
+      <div class="toolbar">
+        <input class="search" type="search" placeholder="Buscar por título" />
+        <div class="filters">
+          <button class="filter active">Todas</button>
+          <button class="filter">Backend</button>
+          <button class="filter">Bases de datos</button>
+        </div>
+      </div>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Título</th>
+            <th>Categoría</th>
+            <th>Nivel</th>
+            <th>Instructor</th>
+            <th class="price">Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="clickable">
+            <td>
+              <p class="row-title">TypeScript desde cero</p>
+              <p class="row-text">Tipos, interfaces y genéricos aplicados a un proyecto real con Node.</p>
+            </td>
+            <td>Backend</td>
+            <td><span class="badge beginner">Inicial</span></td>
+            <td>Marta</td>
+            <td class="price">49,99 €</td>
+          </tr>
+          <tr class="clickable">
+            <td>
+              <p class="row-title">Prisma en producción</p>
+              <p class="row-text">Migraciones, relaciones y rendimiento cuando la base de datos crece.</p>
+            </td>
+            <td>Bases de datos</td>
+            <td><span class="badge advanced">Avanzado</span></td>
+            <td>Pablo</td>
+            <td class="price">89,00 €</td>
+          </tr>
+          <tr class="clickable">
+            <td>
+              <p class="row-title">Testing de APIs con Vitest</p>
+              <p class="row-text empty">Sin descripción</p>
+            </td>
+            <td>Sin categoría</td>
+            <td><span class="badge intermediate">Intermedio</span></td>
+            <td>Pablo</td>
+            <td class="price">39,00 €</td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+
+    <!-- Detalle del curso -->
+    <main class="page">
+      <nav class="breadcrumb">
+        <a href="#">Cursos</a>
+        <span>TypeScript desde cero</span>
+      </nav>
+      <div class="layout">
+        <article class="detail">
+          <span class="badge beginner">Inicial</span>
+          <h1>TypeScript desde cero</h1>
+          <p>
+            Tipos, interfaces y genéricos aplicados a un proyecto real con Node. Empezamos con JavaScript que ya
+            conoces y vamos añadiendo tipos hasta tener una API pequeña completamente tipada.
+          </p>
+          <dl class="detail-meta">
+            <div>
+              <dt>Nivel</dt>
+              <dd>Inicial</dd>
+            </div>
+            <div>
+              <dt>Plazas</dt>
+              <dd>20</dd>
+            </div>
+          </dl>
+        </article>
+        <aside class="enroll-box">
+          <p class="price">49,99 €</p>
+          <p class="alert success">Te has inscrito en el curso</p>
+          <button class="button primary block">Inscribirme</button>
+          <small>Necesitas una cuenta de alumno para inscribirte.</small>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Entrar -->
+    <main class="page">
+      <form class="login">
+        <h1>Entrar</h1>
+        <p class="alert danger">Email o contraseña incorrectos</p>
+        <label class="field">
+          Email
+          <input type="email" name="email" value="luis@academia.dev" />
+        </label>
+        <label class="field">
+          Contraseña
+          <input type="password" name="password" />
+        </label>
+        <button class="button primary block">Entrar</button>
+        <p>No tienes cuenta <a href="#">Crear cuenta</a></p>
+      </form>
+    </main>
+
+    <!-- Mis inscripciones -->
+    <main class="page">
+      <h1>Mis inscripciones</h1>
+      <ul class="list">
+        <li class="list-item">
+          <strong>TypeScript desde cero</strong>
+          <span>Inscrito el 15 dic 2026</span>
+        </li>
+        <li class="list-item">
+          <strong>PostgreSQL para aplicaciones web</strong>
+          <span>Inscrito el 12 dic 2026</span>
+        </li>
+      </ul>
+    </main>
+
+    <!-- Gestionar cursos -->
+    <main class="page">
+      <h1>Gestionar cursos</h1>
+      <div class="layout">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Título</th>
+              <th>Nivel</th>
+              <th class="price">Precio</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="selected">
+              <td><p class="row-title">TypeScript desde cero</p></td>
+              <td>Inicial</td>
+              <td class="price">49,99 €</td>
+              <td class="actions">
+                <button class="button secondary small">Editar</button>
+                <button class="button danger small">Eliminar</button>
+              </td>
+            </tr>
+            <tr>
+              <td><p class="row-title">APIs REST con Express</p></td>
+              <td>Intermedio</td>
+              <td class="price">79,00 €</td>
+              <td class="actions">
+                <button class="button secondary small">Editar</button>
+                <button class="button danger small">Eliminar</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <form class="panel">
+          <h2>Nuevo curso</h2>
+          <div class="panel-body">
+            <label class="field error">
+              Título
+              <input name="title" value="TS" />
+              <small>Mínimo 3 caracteres</small>
+            </label>
+            <label class="field">
+              Descripción
+              <textarea name="description" placeholder="Opcional"></textarea>
+            </label>
+            <div class="form-grid">
+              <label class="field">
+                Precio (€)
+                <input name="price" type="number" value="49.99" />
+              </label>
+              <label class="field">
+                Plazas
+                <input name="maxSeats" type="number" value="20" />
+              </label>
+              <label class="field">
+                Nivel
+                <select name="level">
+                  <option>Inicial</option>
+                  <option>Intermedio</option>
+                  <option>Avanzado</option>
+                </select>
+              </label>
+              <label class="field">
+                Categoría
+                <select name="categoryId">
+                  <option>Backend</option>
+                  <option>Bases de datos</option>
+                </select>
+              </label>
+            </div>
+          </div>
+          <div class="panel-footer">
+            <button class="button primary block">Crear curso</button>
+            <button class="button secondary block" type="button">Cancelar</button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <!-- Avisos y estados -->
+    <main class="page">
+      <p class="alert danger">No se puede eliminar: el curso tiene inscripciones</p>
+      <br />
+      <p class="loading">Cargando cursos…</p>
+      <br />
+      <div class="empty-state">
+        Ningún curso coincide con la búsqueda
+        <button class="button secondary">Quitar filtros</button>
+      </div>
+    </main>
+  </body>
+</html>
